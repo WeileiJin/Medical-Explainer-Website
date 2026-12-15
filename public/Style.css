@@ -1,0 +1,131 @@
+
+/* General page settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #263746;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e1e8ee;
+}
+
+nav h2 {
+    color: #167d91;
+    margin: 0;
+}
+
+nav span {
+    color: #687985;
+    font-size: 14px;
+}
+
+/* Main content */
+
+main {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Welcome section */
+
+.welcome {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    color: #176b87;
+}
+
+.welcome p {
+    color: #667783;
+    line-height: 1.6;
+}
+
+/* Upload and text sections */
+
+.upload-section,
+.text-section,
+.result-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #e1e8ee;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+input[type="file"] {
+    margin-top: 15px;
+}
+
+.hint {
+    color: #8997a1;
+    font-size: 13px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border: 1px solid #ccd7df;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #167d91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #105e70;
+}
+
+/* Results */
+
+#result {
+    background-color: #f4f8fb;
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 80px;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #87949d;
+    font-size: 13px;
+}

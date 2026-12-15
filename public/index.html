@@ -1,0 +1,112 @@
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>MedExplain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Dr.ME</h1>
+
+    <p>
+        Understand your medical instructions
+        more easily.
+    </p>
+
+    <input type="file" id="fileInput" accept=".pdf">
+
+    <button onclick="uploadFile()">
+        Upload Instructions
+    </button>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedExplain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>MedExplain</h2>
+        <span>Healthcare made easier to understand.</span>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="welcome">
+            <h1>Understand Your Medical Instructions.</h1>
+
+            <p>
+                Upload your medical documents or paste your
+                instructions. We'll help make them easier to understand.
+            </p>
+        </section>
+
+        <!-- Document Upload -->
+        <section class="upload-section">
+
+            <h2>Upload Your Document</h2>
+
+            <input type="file" id="fileInput" accept=".pdf,.txt">
+
+            <p class="hint">
+                Supported formats: PDF and TXT
+            </p>
+
+        </section>
+
+        <!-- Text Input -->
+        <section class="text-section">
+
+            <h2>Or Paste Your Instructions</h2>
+
+            <textarea
+                id="medicalText"
+                placeholder="Paste your medical instructions here..."
+            ></textarea>
+
+        </section>
+
+        <!-- Action Button -->
+        <button id="simplifyBtn">
+            Simplify My Instructions
+        </button>
+
+        <!-- Results -->
+        <section class="result-section">
+
+            <h2>Your Simplified Instructions</h2>
+
+            <div id="result">
+                Your results will appear here.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        MedExplain | Making healthcare information accessible.
+        <p>Always confirm medical instructions with your healthcare professional.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
